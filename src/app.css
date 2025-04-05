@@ -1,0 +1,4490 @@
+/* 3 */
+
+position: relative;
+width: 1440px;
+height: 6250px;
+
+background: #FEFFF0;
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 94.17%;
+right: -4.65%;
+top: 25.96%;
+bottom: 71.99%;
+
+background: #F3ABCB;
+border: 2px solid #000000;
+box-shadow: 0px 7.76457px 0px #BEBFB4;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: -4.65%;
+right: 94.17%;
+top: 19.42%;
+bottom: 78.54%;
+
+background: #F3ABCB;
+border: 2px solid #000000;
+box-shadow: 0px 7.76457px 0px #BEBFB4;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 93.26%;
+right: -3.75%;
+top: 1.29%;
+bottom: 96.67%;
+
+background: #F3ABCB;
+border: 2px solid #000000;
+box-shadow: 0px 7.76457px 0px #BEBFB4;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: -4.58%;
+right: 94.1%;
+top: 4.11%;
+bottom: 93.85%;
+
+background: #F3ABCB;
+border: 2px solid #000000;
+box-shadow: 0px 7.76457px 0px #BEBFB4;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Frame 19 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 121px;
+
+position: absolute;
+width: 1251px;
+height: 599.46px;
+left: calc(50% - 1251px/2 + 6.5px);
+top: 447.12px;
+
+
+
+/* Frame 18 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 25px;
+
+width: 618px;
+height: 599.46px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 14 */
+
+width: 143.48px;
+height: 149.35px;
+
+background: #F3ABCB;
+box-shadow: 0px 16px 0px rgba(0, 0, 0, 0.25);
+transform: rotate(55.01deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 57.34%;
+bottom: -57.34%;
+
+background: #000000;
+box-shadow: 0px 4px 0px rgba(0, 0, 0, 0.25);
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 53.55%;
+right: 11.54%;
+top: 67.8%;
+bottom: 0.41%;
+
+background: #000000;
+box-shadow: 0px 4px 0px rgba(0, 0, 0, 0.25);
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 81.25%;
+right: 16.45%;
+top: 73.24%;
+bottom: 24.44%;
+
+background: #000000;
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.66%;
+right: 26.05%;
+top: 67.58%;
+bottom: 30.26%;
+
+background: #000000;
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 67.38%;
+right: 25.37%;
+top: 76.25%;
+bottom: 16.11%;
+
+background: #000000;
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Frame 16 */
+
+width: 618px;
+height: 222px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Rectangle 7 */
+
+position: absolute;
+width: 341px;
+height: 44px;
+left: 252px;
+top: 159px;
+
+background: #FFDC58;
+
+
+/* I design ✍️ top notch websites */
+
+position: absolute;
+width: 618px;
+height: 222px;
+left: 0px;
+top: 0px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 400;
+font-size: 80px;
+line-height: 102px;
+
+color: #000000;
+
+border: 3px solid #000000;
+
+
+/* Frame 17 */
+
+width: 352.95px;
+height: 124.27px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 5 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 30px 55px;
+gap: 10px;
+
+position: absolute;
+width: 291px;
+height: 97px;
+left: 0.92px;
+top: 24.52px;
+
+background: #BAE6FF;
+border: 8px solid #000000;
+border-radius: 92px;
+transform: rotate(0.54deg);
+
+
+/* See Portfolio */
+
+width: 181px;
+height: 37px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 29px;
+line-height: 37px;
+/* identical to box height */
+text-align: center;
+
+color: #000000;
+
+transform: rotate(0.54deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 13 */
+
+position: absolute;
+width: 38.55px;
+height: 81.23px;
+left: 323.14px;
+top: 74.38px;
+
+transform: rotate(32.89deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 93.93%;
+right: -15.28%;
+top: 15.32%;
+bottom: 54.03%;
+
+background: #000000;
+transform: matrix(0.06, 1, 1, -0.06, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 72.2%;
+right: -28.5%;
+top: 44.19%;
+bottom: 25.45%;
+
+background: #000000;
+transform: matrix(0.06, 1, 1, -0.06, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 32.62%;
+right: -7.15%;
+top: 60.03%;
+bottom: 18.24%;
+
+background: #000000;
+transform: matrix(0.06, 1, 1, -0.06, 0, 0);
+
+
+/* Shape/Rectangle/Size7 */
+
+width: 512px;
+height: 512px;
+
+filter: drop-shadow(-9px 10px 0px rgba(0, 0, 0, 0.44));
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Fill */
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+/* Paper */
+background: #FFFFFF;
+
+
+/* Border */
+
+position: absolute;
+width: 548px;
+height: 540px;
+left: -17px;
+top: -13px;
+
+
+
+/* Vector */
+
+position: absolute;
+width: 2.57px;
+left: -0.73px;
+top: -13px;
+bottom: -12px;
+
+/* Line/Dark */
+border: 6px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 2.02px;
+left: -17px;
+right: -14px;
+bottom: -1.42px;
+
+/* Line/Dark */
+border: 6px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+width: 2.28px;
+right: -0.8px;
+top: -9px;
+bottom: -15px;
+
+/* Line/Dark */
+border: 6px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 1.25px;
+left: -6px;
+right: -19px;
+top: -0.05px;
+
+/* Line/Dark */
+border: 6px solid #000000;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 420px;
+height: 404px;
+left: 46px;
+top: 54px;
+
+background: rgba(73, 72, 72, 0.19);
+border: 4px solid #000000;
+
+
+/* 3 */
+
+position: absolute;
+width: 92.01px;
+height: 92.01px;
+left: -20px;
+top: 86px;
+
+filter: drop-shadow(2px 4px 0px #000000);
+
+
+/* Bg */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 92.01px;
+height: 92.01px;
+left: -20px;
+top: 86px;
+
+background: #FFDC58;
+border: 2px solid #000000;
+border-radius: 50px;
+
+
+/* Icon */
+
+position: absolute;
+width: 47.11px;
+height: 67.93px;
+left: 2.38px;
+top: 97.81px;
+
+
+
+/* Fill 1 */
+
+position: absolute;
+width: 16.15px;
+height: 8px;
+left: 16.89px;
+top: 151.58px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 3 */
+
+position: absolute;
+width: 12.05px;
+height: 3.02px;
+left: 20.3px;
+top: 157.5px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 5 */
+
+position: absolute;
+width: 4px;
+height: 4.97px;
+left: 27.46px;
+top: 160.66px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 7 */
+
+position: absolute;
+width: 3.97px;
+height: 3.26px;
+left: 16.89px;
+top: 151.61px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 9 */
+
+position: absolute;
+width: 19.37px;
+height: 36.6px;
+left: 2.44px;
+top: 117.35px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 11 */
+
+position: absolute;
+width: 36.23px;
+height: 47.48px;
+left: 2.78px;
+top: 108.59px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 13 */
+
+position: absolute;
+width: 19.74px;
+height: 9.89px;
+left: 15.79px;
+top: 150.15px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 15 */
+
+position: absolute;
+width: 15.02px;
+height: 6.69px;
+left: 16.75px;
+top: 150.81px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 17 */
+
+position: absolute;
+width: 15.6px;
+height: 5.24px;
+left: 18.31px;
+top: 157.52px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 22 */
+
+position: absolute;
+width: 16.59px;
+height: 24.76px;
+left: 12.4px;
+top: 119.94px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 24 */
+
+position: absolute;
+width: 5.11px;
+height: 3.22px;
+left: 44.38px;
+top: 121.48px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 26 */
+
+position: absolute;
+width: 5.03px;
+height: 3.97px;
+left: 38.35px;
+top: 106.88px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 19 */
+
+position: absolute;
+width: 7.51px;
+height: 5.83px;
+left: 25.06px;
+top: 159.92px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 28 */
+
+position: absolute;
+width: 2.25px;
+height: 6.22px;
+left: 20.61px;
+top: 97.81px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Fill 31 */
+
+position: absolute;
+width: 5.29px;
+height: 4.15px;
+left: 2.38px;
+top: 104.05px;
+
+background: #231F20;
+border-radius: 50px;
+
+
+/* Vector 3 */
+
+position: absolute;
+width: 81.6px;
+height: 63.47px;
+left: 437px;
+top: 15.29px;
+
+border: 7px solid #000000;
+border-radius: 92px;
+transform: rotate(-51.98deg);
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 71.88%;
+right: -1.37%;
+top: 99.77%;
+bottom: -24.71%;
+
+background: #FF6258;
+border: 3px solid #000000;
+box-shadow: 0px 7.76457px 0px #BEBFB4;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Ellipse 8 */
+
+position: absolute;
+left: 35.94%;
+right: 60.16%;
+top: 4.52%;
+bottom: 91.57%;
+
+background: #000000;
+
+
+/* Ellipse 9 */
+
+position: absolute;
+left: 59.96%;
+right: 36.13%;
+top: 4.52%;
+bottom: 91.57%;
+
+background: #000000;
+
+
+/* Frame 95481 */
+
+position: absolute;
+width: 97.09px;
+height: 72.61px;
+left: 204px;
+top: 223.15px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 29.2%;
+right: 55.57%;
+top: 36.23%;
+bottom: 27.54%;
+
+background: #0C0C0C;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 67.03%;
+right: 18.01%;
+top: 49.37%;
+bottom: 10.63%;
+
+background: #0C0C0C;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 100%;
+bottom: -74.04%;
+
+background: #0C0C0C;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Frame 22 */
+
+position: absolute;
+width: 309.57px;
+height: 183.69px;
+left: 768px;
+top: 299px;
+
+
+
+/* Arrow_07 */
+
+position: absolute;
+width: 130px;
+height: 130px;
+left: 213.92px;
+top: 0px;
+
+transform: rotate(42.63deg);
+
+
+/* Group */
+
+position: absolute;
+left: 47.52%;
+right: -47.43%;
+top: 21.95%;
+bottom: 37.84%;
+
+filter: drop-shadow(-1px 4px 0px #000000);
+transform: rotate(42.63deg);
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 42.16%;
+right: -40.94%;
+top: 27.77%;
+bottom: 39.93%;
+
+background: #000000;
+border: 1px solid #000000;
+transform: rotate(42.63deg);
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 102.13%;
+right: -27.82%;
+top: 72.21%;
+bottom: -0.41%;
+
+background: #000000;
+border: 1px solid #000000;
+transform: rotate(42.63deg);
+
+
+/* Frame 21 */
+
+position: absolute;
+width: 146.59px;
+height: 69.49px;
+left: 0px;
+top: 25.88px;
+
+transform: rotate(-6.96deg);
+
+
+/* Frame 20 */
+
+position: absolute;
+width: 31.95px;
+height: 29.27px;
+left: 11.91px;
+top: 49.12px;
+
+transform: rotate(8.96deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 66.57%;
+right: 20.21%;
+top: 42.18%;
+bottom: 28.56%;
+
+background: #000000;
+transform: matrix(0.91, -0.42, -0.39, -0.92, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 29.92%;
+right: 56.86%;
+top: 45.36%;
+bottom: 25.38%;
+
+background: #000000;
+transform: matrix(0.91, -0.42, -0.39, -0.92, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 26.11%;
+right: -14.52%;
+top: 103.27%;
+bottom: -57.44%;
+
+background: #000000;
+transform: matrix(0.91, -0.42, -0.39, -0.92, 0, 0);
+
+
+/* ZAINAB */
+
+position: absolute;
+width: 100px;
+height: 37px;
+left: 43.88px;
+top: 40.92px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 29px;
+line-height: 37px;
+/* identical to box height */
+
+color: #000000;
+
+text-shadow: 0px 4px 0px rgba(231, 231, 231, 0.32);
+transform: rotate(-23.4deg);
+
+
+/* navbar */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 22px;
+gap: 205px;
+isolation: isolate;
+
+position: absolute;
+width: 732.96px;
+height: 93px;
+left: calc(50% - 732.96px/2 - 0.02px);
+top: 58px;
+
+background: #FFFFFF;
+border: 5px solid #000000;
+box-shadow: 6px 6px 0px rgba(0, 0, 0, 0.25);
+
+
+/* Frame 3 */
+
+width: 136.96px;
+height: 49px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* Frame 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 15px;
+
+position: absolute;
+width: 132.96px;
+height: 49px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+width: 48.96px;
+height: 49px;
+
+background: #0C0C0C;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* znis */
+
+width: 69px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 400;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #0C0C0C;
+
+border: 0.5px solid #0C0C0C;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 14 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 32px;
+isolation: isolate;
+
+width: 347px;
+height: 31px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Rectangle 24 */
+
+position: absolute;
+width: 86px;
+height: 10px;
+left: 130.04px;
+top: 15px;
+
+background: #FFDC58;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+z-index: 0;
+
+
+/* About // */
+
+width: 96px;
+height: 31px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+/* identical to box height */
+
+color: #0C0C0C;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+z-index: 1;
+
+
+/* Portfolio */
+
+width: 101px;
+height: 31px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+/* identical to box height */
+
+color: #0C0C0C;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Hire Me */
+
+width: 86px;
+height: 31px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+/* identical to box height */
+
+color: #0C0C0C;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Rectangle 26 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 729px;
+top: 9px;
+
+background: #FFFFFF;
+border: 3px solid #000000;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+z-index: 2;
+
+
+/* Rectangle 27 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: 729px;
+top: 99px;
+
+background: #FFFFFF;
+border: 3px solid #000000;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+z-index: 3;
+
+
+/* Rectangle 28 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: -7px;
+top: 100px;
+
+background: #FFFFFF;
+border: 3px solid #000000;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+z-index: 4;
+
+
+/* Rectangle 29 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 14px;
+height: 14px;
+left: -7px;
+top: 7px;
+
+background: #FFFFFF;
+border: 3px solid #000000;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+/* Inside auto layout */
+flex: none;
+order: 5;
+flex-grow: 0;
+z-index: 5;
+
+
+/* Line 3 */
+
+position: absolute;
+width: 89.02px;
+height: 0px;
+left: 345px;
+top: 91.02px;
+
+border: 4px solid #000000;
+transform: rotate(-90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 6;
+flex-grow: 0;
+z-index: 6;
+
+
+/* Line 4 */
+
+position: absolute;
+width: 89.02px;
+height: 0px;
+left: 482px;
+top: 92.02px;
+
+border: 4px solid #000000;
+transform: rotate(-90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 7;
+flex-grow: 0;
+z-index: 7;
+
+
+/* Line 5 */
+
+position: absolute;
+width: 89.02px;
+height: 0px;
+left: 616px;
+top: 91.02px;
+
+border: 4px solid #000000;
+transform: rotate(-90deg);
+
+/* Inside auto layout */
+flex: none;
+order: 8;
+flex-grow: 0;
+z-index: 8;
+
+
+/* Services we’re providing that derive 99% result */
+
+position: absolute;
+width: 563px;
+height: 122px;
+left: calc(50% - 563px/2 - 340.5px);
+top: 1414px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #000000;
+
+
+
+/* Line 7 */
+
+position: absolute;
+width: 1448px;
+height: 0px;
+left: calc(50% - 1448px/2 + 0px);
+top: 234px;
+
+border: 6px solid #000000;
+
+
+/* Line 8 */
+
+position: absolute;
+width: 1448px;
+height: 0px;
+left: calc(50% - 1448px/2 - 4px);
+top: 6016px;
+
+border: 6px solid #000000;
+
+
+/* Frame 41 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+
+position: absolute;
+width: 1338px;
+height: 888px;
+left: 102px;
+top: 1616px;
+
+border-width: 3px 0px;
+border-style: solid;
+border-color: #000000;
+
+
+/* Frame 39 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 448px;
+height: 362px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 37 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 41px 319px 41px 21px;
+gap: 7px;
+
+width: 448px;
+height: 181px;
+
+border-bottom: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* 39 */
+
+width: 59px;
+height: 61px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Projects */
+
+width: 114px;
+height: 31px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 38 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 41px 294px 41px 21px;
+gap: 7px;
+
+width: 448px;
+height: 181px;
+
+border: 0px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* 100k+ */
+
+width: 139px;
+height: 61px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* generated */
+
+width: 139px;
+height: 31px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 40 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+align-items: flex-start;
+align-content: flex-start;
+padding: 0px;
+row-gap: 0px;
+
+width: 890px;
+height: 888px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 33 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 447px;
+height: 444px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+margin: 0px -4px;
+
+
+/* Frame 28 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 60px 82px 60px 26px;
+gap: 19px;
+
+width: 447px;
+height: 336px;
+
+border-width: 0px 3px 3px 3px;
+border-style: solid;
+border-color: #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 26 */
+
+box-sizing: border-box;
+
+width: 70px;
+height: 70px;
+
+background: #FFDC58;
+border: 3px solid #000000;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 25 */
+
+position: absolute;
+width: 42.57px;
+height: 37px;
+left: 14px;
+top: 17px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 100%;
+bottom: -100%;
+
+background: #000000;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* User Research */
+
+width: 249px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services we’re providing that derive 99% result */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 31 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 31px 90px 31px 26px;
+gap: 19px;
+
+width: 447px;
+height: 108px;
+
+border-width: 0px 3px 3px 3px;
+border-style: solid;
+border-color: #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Learn more */
+
+width: 331px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 34 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 447px;
+height: 444px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+margin: 0px -4px;
+
+
+/* Frame 28 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 60px 82px 60px 26px;
+gap: 19px;
+
+width: 447px;
+height: 336px;
+
+border-bottom: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 26 */
+
+box-sizing: border-box;
+
+width: 70px;
+height: 70px;
+
+background: #C5A1FF;
+border: 3px solid #000000;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 42 */
+
+position: absolute;
+width: 48px;
+height: 54.78px;
+left: 11px;
+top: 8px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 32.95%;
+top: 76.01%;
+bottom: -59.28%;
+
+background: #000000;
+transform: matrix(0.91, 0.41, 0.41, -0.91, 0, 0);
+
+
+/* Wireframing */
+
+width: 212px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services we’re providing that derive 99% result */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 31 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 31px 90px 31px 26px;
+gap: 19px;
+
+width: 447px;
+height: 108px;
+
+border-bottom: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Learn more */
+
+width: 331px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 35 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 447px;
+height: 444px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+margin: 0px -4px;
+
+
+/* Frame 28 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 60px 82px 60px 26px;
+gap: 19px;
+
+width: 447px;
+height: 336px;
+
+border-width: 0px 3px 3px 3px;
+border-style: solid;
+border-color: #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 26 */
+
+box-sizing: border-box;
+
+width: 70px;
+height: 70px;
+
+background: #FF6258;
+border: 3px solid #000000;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 43 */
+
+position: absolute;
+width: 30px;
+height: 44.35px;
+left: 20px;
+top: 13px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 100%;
+bottom: -100%;
+
+background: #000000;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* UI Designing */
+
+width: 216px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services we’re providing that derive 99% result */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 31 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 31px 90px 31px 26px;
+gap: 19px;
+
+width: 447px;
+height: 108px;
+
+border-width: 0px 3px 3px 3px;
+border-style: solid;
+border-color: #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Learn more */
+
+width: 331px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 36 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+
+width: 447px;
+height: 444px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Frame 28 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 60px 82px 60px 26px;
+gap: 19px;
+
+width: 447px;
+height: 336px;
+
+border-bottom: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 26 */
+
+box-sizing: border-box;
+
+width: 70px;
+height: 70px;
+
+background: #61BCFF;
+border: 3px solid #000000;
+border-radius: 50px;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 44 */
+
+position: absolute;
+width: 45.73px;
+height: 38.67px;
+left: 12px;
+top: 16px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 100%;
+bottom: -100%;
+
+background: #000000;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Prototyping */
+
+width: 211px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Services we’re providing that derive 99% result */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Frame 31 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 31px 90px 31px 26px;
+gap: 19px;
+
+width: 447px;
+height: 108px;
+
+border-bottom: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Learn more */
+
+width: 331px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 21 */
+
+position: absolute;
+width: 64.28px;
+height: 58.9px;
+left: 701.17px;
+top: 1427px;
+
+transform: rotate(8.96deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 66.57%;
+right: 20.21%;
+top: 42.18%;
+bottom: 28.56%;
+
+background: #000000;
+transform: matrix(0.91, -0.42, -0.39, -0.92, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 29.92%;
+right: 56.86%;
+top: 45.36%;
+bottom: 25.38%;
+
+background: #000000;
+transform: matrix(0.91, -0.42, -0.39, -0.92, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 26.11%;
+right: -14.52%;
+top: 103.27%;
+bottom: -57.44%;
+
+background: #000000;
+transform: matrix(0.91, -0.42, -0.39, -0.92, 0, 0);
+
+
+/* Frame 24 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: center;
+padding: 39px 168px;
+gap: 10px;
+
+position: absolute;
+width: 1574px;
+height: 139px;
+left: calc(50% - 1574px/2);
+top: 1195px;
+
+background: #000000;
+
+
+/* Frame 23 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 113px;
+
+width: 1238px;
+height: 61px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Figma */
+
+width: 138px;
+height: 61px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Framer */
+
+width: 160px;
+height: 61px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Webflow */
+
+width: 200px;
+height: 61px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Notion */
+
+width: 154px;
+height: 61px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 3;
+flex-grow: 0;
+
+
+/* Lottie */
+
+width: 134px;
+height: 61px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #FFFFFF;
+
+
+/* Inside auto layout */
+flex: none;
+order: 4;
+flex-grow: 0;
+
+
+/* Shape/Rectangle/Size7 */
+
+position: absolute;
+width: 536px;
+height: 536px;
+left: 165px;
+top: 2779px;
+
+filter: drop-shadow(-9.42188px 10.4688px 0px rgba(0, 0, 0, 0.44));
+
+
+/* Fill */
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+/* Paper */
+background: #FFFFFF;
+
+
+/* Border */
+
+position: absolute;
+width: 573.69px;
+height: 565.31px;
+left: -17.8px;
+top: -13.61px;
+
+
+
+/* Vector */
+
+position: absolute;
+width: 2.69px;
+left: -0.76px;
+top: -13.61px;
+bottom: -12.56px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 2.11px;
+left: -17.8px;
+right: -14.66px;
+bottom: -1.49px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+width: 2.39px;
+right: -0.84px;
+top: -9.42px;
+bottom: -15.7px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 1.3px;
+left: -6.28px;
+right: -19.89px;
+top: -0.05px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 463.77px;
+height: 293.12px;
+left: 35.59px;
+top: 45.02px;
+
+background: linear-gradient(0deg, rgba(228, 192, 192, 0.06), rgba(228, 192, 192, 0.06)), url(image);
+border: 4.41553px solid #000000;
+
+
+/* Frame 95471 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 70px;
+
+position: absolute;
+width: 447px;
+height: 120px;
+left: 36px;
+top: 370px;
+
+
+
+/* Frame 95470 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 339px;
+height: 120px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Portfolio design */
+
+width: 278px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* UI design - User research - webflow develop */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95469 */
+
+width: 38px;
+height: 38px;
+
+background: #000000;
+box-shadow: 4px 4px 0px #8E8F87;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95468 */
+
+position: absolute;
+width: 24.36px;
+height: 24.58px;
+left: 7px;
+top: 7px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 50.87%;
+right: -16.56%;
+top: 0%;
+bottom: 24.06%;
+
+border: 2.40017px solid #FDFDFD;
+transform: rotate(41.59deg);
+
+
+/* Rectangle 415 */
+
+position: absolute;
+width: 100px;
+height: 100px;
+left: 115px;
+top: 443px;
+
+background: #D9D9D9;
+
+
+/* Shape/Rectangle/Size7 */
+
+position: absolute;
+width: 536px;
+height: 536px;
+left: 168px;
+top: 3402px;
+
+filter: drop-shadow(-9.42188px 10.4688px 0px rgba(0, 0, 0, 0.44));
+
+
+/* Fill */
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+/* Paper */
+background: #FFFFFF;
+
+
+/* Border */
+
+position: absolute;
+width: 573.69px;
+height: 565.31px;
+left: -17.8px;
+top: -13.61px;
+
+
+
+/* Vector */
+
+position: absolute;
+width: 2.69px;
+left: -0.76px;
+top: -13.61px;
+bottom: -12.56px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 2.11px;
+left: -17.8px;
+right: -14.66px;
+bottom: -1.49px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+width: 2.39px;
+right: -0.84px;
+top: -9.42px;
+bottom: -15.7px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 1.3px;
+left: -6.28px;
+right: -19.89px;
+top: -0.05px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 463.77px;
+height: 293.12px;
+left: 35.59px;
+top: 45.02px;
+
+background: url(image);
+border: 4.41553px solid #000000;
+
+
+/* Frame 95471 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 70px;
+
+position: absolute;
+width: 447px;
+height: 120px;
+left: 36px;
+top: 370px;
+
+
+
+/* Frame 95470 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 339px;
+height: 120px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Portfolio design */
+
+width: 278px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* UI design - User research - webflow develop */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95469 */
+
+width: 38px;
+height: 38px;
+
+background: #000000;
+box-shadow: 4px 4px 0px #8E8F87;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95468 */
+
+position: absolute;
+width: 24.36px;
+height: 24.58px;
+left: 7px;
+top: 7px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 50.87%;
+right: -16.56%;
+top: 0%;
+bottom: 24.06%;
+
+border: 2.40017px solid #FDFDFD;
+transform: rotate(41.59deg);
+
+
+/* Shape/Rectangle/Size7 */
+
+position: absolute;
+width: 536px;
+height: 536px;
+left: 787px;
+top: 2779px;
+
+filter: drop-shadow(-9.42188px 10.4688px 0px rgba(0, 0, 0, 0.44));
+
+
+/* Fill */
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+/* Paper */
+background: #FFFFFF;
+
+
+/* Border */
+
+position: absolute;
+width: 573.69px;
+height: 565.31px;
+left: -17.8px;
+top: -13.61px;
+
+
+
+/* Vector */
+
+position: absolute;
+width: 2.69px;
+left: -0.76px;
+top: -13.61px;
+bottom: -12.56px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 2.11px;
+left: -17.8px;
+right: -14.66px;
+bottom: -1.49px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+width: 2.39px;
+right: -0.84px;
+top: -9.42px;
+bottom: -15.7px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 1.3px;
+left: -6.28px;
+right: -19.89px;
+top: -0.05px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 463.77px;
+height: 293.12px;
+left: 35.59px;
+top: 45.02px;
+
+background: url(image);
+border: 4.41553px solid #000000;
+
+
+/* Frame 95471 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 70px;
+
+position: absolute;
+width: 447px;
+height: 120px;
+left: 36px;
+top: 370px;
+
+
+
+/* Frame 95470 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 339px;
+height: 120px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Portfolio design */
+
+width: 278px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* UI design - User research - webflow develop */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95469 */
+
+width: 38px;
+height: 38px;
+
+background: #000000;
+box-shadow: 4px 4px 0px #8E8F87;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95468 */
+
+position: absolute;
+width: 24.36px;
+height: 24.58px;
+left: 7px;
+top: 7px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 50.87%;
+right: -16.56%;
+top: 0%;
+bottom: 24.06%;
+
+border: 2.40017px solid #FDFDFD;
+transform: rotate(41.59deg);
+
+
+/* Shape/Rectangle/Size7 */
+
+position: absolute;
+width: 536px;
+height: 536px;
+left: 790px;
+top: 3402px;
+
+filter: drop-shadow(-9.42188px 10.4688px 0px rgba(0, 0, 0, 0.44));
+
+
+/* Fill */
+
+position: absolute;
+left: 0px;
+right: 0px;
+top: 0px;
+bottom: 0px;
+
+/* Paper */
+background: #FFFFFF;
+
+
+/* Border */
+
+position: absolute;
+width: 573.69px;
+height: 565.31px;
+left: -17.8px;
+top: -13.61px;
+
+
+
+/* Vector */
+
+position: absolute;
+width: 2.69px;
+left: -0.76px;
+top: -13.61px;
+bottom: -12.56px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 2.11px;
+left: -17.8px;
+right: -14.66px;
+bottom: -1.49px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+width: 2.39px;
+right: -0.84px;
+top: -9.42px;
+bottom: -15.7px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+height: 1.3px;
+left: -6.28px;
+right: -19.89px;
+top: -0.05px;
+
+/* Line/Dark */
+border: 6.28125px solid #000000;
+
+
+/* Rectangle 6 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 463.77px;
+height: 293.12px;
+left: 35.59px;
+top: 45.02px;
+
+background: url(image);
+border: 4.41553px solid #000000;
+
+
+/* Frame 95471 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: flex-start;
+padding: 0px;
+gap: 70px;
+
+position: absolute;
+width: 447px;
+height: 120px;
+left: 36px;
+top: 370px;
+
+
+
+/* Frame 95470 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 12px;
+
+width: 339px;
+height: 120px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Portfolio design */
+
+width: 278px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* UI design - User research - webflow develop */
+
+width: 339px;
+height: 62px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 24px;
+line-height: 31px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95469 */
+
+width: 38px;
+height: 38px;
+
+background: #000000;
+box-shadow: 4px 4px 0px #8E8F87;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95468 */
+
+position: absolute;
+width: 24.36px;
+height: 24.58px;
+left: 7px;
+top: 7px;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 50.87%;
+right: -16.56%;
+top: 0%;
+bottom: 24.06%;
+
+border: 2.40017px solid #FDFDFD;
+transform: rotate(41.59deg);
+
+
+/* Frame 95473 */
+
+position: absolute;
+width: 663.91px;
+height: 159.78px;
+left: 472px;
+top: 2550px;
+
+
+
+/* Frame 18 */
+
+position: absolute;
+width: 112.83px;
+height: 117.44px;
+left: 599.22px;
+top: 0px;
+
+background: #BAE6FF;
+box-shadow: 0px 12.5815px 0px rgba(0, 0, 0, 0.25);
+transform: rotate(55.01deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 57.34%;
+bottom: -57.34%;
+
+background: #000000;
+box-shadow: 0px 3.14537px 0px rgba(0, 0, 0, 0.25);
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 53.55%;
+right: 11.54%;
+top: 67.8%;
+bottom: 0.41%;
+
+background: #000000;
+box-shadow: 0px 3.14537px 0px rgba(0, 0, 0, 0.25);
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 81.25%;
+right: 16.45%;
+top: 73.24%;
+bottom: 24.44%;
+
+background: #000000;
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 71.66%;
+right: 26.05%;
+top: 67.58%;
+bottom: 30.26%;
+
+background: #000000;
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 67.38%;
+right: 25.37%;
+top: 76.25%;
+bottom: 16.11%;
+
+background: #000000;
+transform: matrix(0.57, 0.82, 0.82, -0.57, 0, 0);
+
+
+/* Frame 95472 */
+
+position: absolute;
+width: 503px;
+height: 109px;
+left: 0px;
+top: 41px;
+
+
+
+/* My Portfolio ️ */
+
+position: absolute;
+width: 496px;
+height: 101px;
+left: calc(50% - 496px/2 - 3.5px);
+top: 0px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 400;
+font-size: 80px;
+line-height: 102px;
+
+color: #000000;
+
+border: 3px solid #000000;
+
+
+/* Underline_05 */
+
+position: absolute;
+width: 358px;
+height: 15px;
+left: 145px;
+top: 94px;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0%;
+right: 0%;
+top: 0%;
+bottom: 0%;
+
+background: #000000;
+
+
+/* Frame 95475 */
+
+position: absolute;
+width: 1233.79px;
+height: 813.88px;
+left: 102.37px;
+top: 4358.12px;
+
+
+
+/* Testimonial card */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 40.7169px;
+gap: 35.63px;
+
+position: absolute;
+width: 641.29px;
+height: 432.86px;
+left: 15.11px;
+top: 0px;
+
+/* White */
+background: #FFFFFF;
+border: 4px solid #000000;
+box-shadow: 11.4651px 11.4651px 0px #BFBFB4;
+border-radius: 2px;
+transform: rotate(2deg);
+
+
+/* “Design is a bridge that connects everyone and everything” */
+
+width: 559.86px;
+height: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 27.9929px;
+line-height: 41px;
+/* or 145% */
+
+/* Dark Gray */
+color: #181818;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 1597884186 */
+
+width: 100px;
+height: 100px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 20.36px;
+
+width: 559.86px;
+height: 94.74px;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Ellipse 5 */
+
+box-sizing: border-box;
+
+width: 91.6px;
+height: 91.6px;
+
+background: url(image);
+border: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10.18px;
+
+width: 444.76px;
+height: 82.18px;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Client First Name */
+
+width: 444.76px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 27.9929px;
+line-height: 36px;
+/* identical to box height, or 127% */
+display: flex;
+align-items: center;
+
+/* Dark Gray */
+color: #2B2B2B;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* UX Designer, Company Name */
+
+width: 444.76px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 25.4481px;
+line-height: 36px;
+/* identical to box height, or 140% */
+display: flex;
+align-items: center;
+
+color: #545454;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Testimonial card */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 40.7169px;
+gap: 35.63px;
+
+position: absolute;
+width: 641.29px;
+height: 293.8px;
+left: 592.89px;
+top: 497.88px;
+
+/* White */
+background: #FFFFFF;
+border: 4px solid #000000;
+box-shadow: 11.4651px 11.4651px 0px #BFBFB4;
+border-radius: 2px;
+transform: rotate(2deg);
+
+
+/* “Design is a bridge that connects everyone and everything” */
+
+width: 559.86px;
+height: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 27.9929px;
+line-height: 41px;
+/* or 145% */
+
+/* Dark Gray */
+color: #181818;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 20.36px;
+
+width: 559.86px;
+height: 94.74px;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Ellipse 7 */
+
+box-sizing: border-box;
+
+width: 91.6px;
+height: 91.6px;
+
+background: url(image);
+border: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10.18px;
+
+width: 444.76px;
+height: 82.18px;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Client Name */
+
+width: 444.76px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 27.9929px;
+line-height: 36px;
+/* identical to box height, or 127% */
+display: flex;
+align-items: center;
+
+/* Dark Gray */
+color: #2B2B2B;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* UX Designer, Company Name */
+
+width: 444.76px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 25.4481px;
+line-height: 36px;
+/* identical to box height, or 140% */
+display: flex;
+align-items: center;
+
+color: #545454;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Testimonial card */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 40.7169px;
+gap: 35.63px;
+
+position: absolute;
+width: 641.29px;
+height: 294.41px;
+left: 580.63px;
+top: 107.7px;
+
+/* White */
+background: #FFFFFF;
+border: 4px solid #000000;
+box-shadow: 11.4651px 11.4651px 0px #BFBFB4;
+border-radius: 2px;
+transform: rotate(-2.4deg);
+
+
+/* “Design is a bridge that connects everyone and everything” */
+
+width: 559.86px;
+height: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 27.9929px;
+line-height: 41px;
+/* or 145% */
+
+/* Dark Gray */
+color: #181818;
+
+transform: rotate(-2.4deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 20.36px;
+
+width: 559.86px;
+height: 95.35px;
+
+transform: rotate(-2.4deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Ellipse 6 */
+
+box-sizing: border-box;
+
+width: 91.6px;
+height: 91.6px;
+
+background: url(image);
+border: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10.18px;
+
+width: 444.15px;
+height: 82.18px;
+
+transform: rotate(-2.4deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Client Name */
+
+width: 444.15px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 27.9929px;
+line-height: 36px;
+/* identical to box height, or 127% */
+display: flex;
+align-items: center;
+
+/* Dark Gray */
+color: #2B2B2B;
+
+transform: rotate(-2.4deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* UX Designer, Company Name */
+
+width: 444.15px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 25.4481px;
+line-height: 36px;
+/* identical to box height, or 140% */
+display: flex;
+align-items: center;
+
+color: #545454;
+
+transform: rotate(-2.4deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Testimonial card */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 40.7169px;
+gap: 35.63px;
+
+position: absolute;
+width: 641.29px;
+height: 293.8px;
+left: 46.89px;
+top: 375.88px;
+
+/* White */
+background: #FFFFFF;
+border: 4px solid #000000;
+box-shadow: 11.4651px 11.4651px 0px #BFBFB4;
+border-radius: 2px;
+transform: rotate(2deg);
+
+
+/* “Design is a bridge that connects everyone and everything” */
+
+width: 559.86px;
+height: 82px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 27.9929px;
+line-height: 41px;
+/* or 145% */
+
+/* Dark Gray */
+color: #181818;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 2 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 20.36px;
+
+width: 559.86px;
+height: 94.74px;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Ellipse 7 */
+
+box-sizing: border-box;
+
+width: 91.6px;
+height: 91.6px;
+
+background: url(image);
+border: 3px solid #000000;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+padding: 0px;
+gap: 10.18px;
+
+width: 444.76px;
+height: 82.18px;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 1;
+
+
+/* Client Name */
+
+width: 444.76px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 27.9929px;
+line-height: 36px;
+/* identical to box height, or 127% */
+display: flex;
+align-items: center;
+
+/* Dark Gray */
+color: #2B2B2B;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* UX Designer, Company Name */
+
+width: 444.76px;
+height: 36px;
+
+font-family: 'Inter';
+font-style: normal;
+font-weight: 500;
+font-size: 25.4481px;
+line-height: 36px;
+/* identical to box height, or 140% */
+display: flex;
+align-items: center;
+
+color: #545454;
+
+transform: rotate(2deg);
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+align-self: stretch;
+flex-grow: 0;
+
+
+/* Frame 95474 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: center;
+padding: 0px;
+gap: 47px;
+
+position: absolute;
+width: 713px;
+height: 122px;
+left: 102px;
+top: 4083px;
+
+
+
+/* Here’s what my clients are saying about my work */
+
+width: 599px;
+height: 122px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Misc_06 */
+
+width: 67px;
+height: 67px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 0.1%;
+right: 0.05%;
+top: 0.01%;
+bottom: 0.61%;
+
+
+
+/* Group */
+
+position: absolute;
+left: 0.1%;
+right: 0.05%;
+top: 0.01%;
+bottom: 0.61%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 0.1%;
+right: 70.71%;
+top: 22.67%;
+bottom: 25.87%;
+
+background: #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 33.79%;
+right: 44.93%;
+top: 17.49%;
+bottom: 41.58%;
+
+background: #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 37.6%;
+right: 48.79%;
+top: 31.88%;
+bottom: 58.76%;
+
+background: #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 54.59%;
+right: 13.7%;
+top: 8.78%;
+bottom: 55.13%;
+
+background: #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 90.53%;
+right: 0.05%;
+top: 0.01%;
+bottom: 73.8%;
+
+background: #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 93.36%;
+right: 0.92%;
+top: 34.15%;
+bottom: 59.5%;
+
+background: #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 32.42%;
+right: 43.14%;
+top: 70.72%;
+bottom: 0.61%;
+
+background: #000000;
+
+
+/* Frame 95476 */
+
+box-sizing: border-box;
+
+position: absolute;
+width: 1235px;
+height: 466px;
+left: 101px;
+top: 5388px;
+
+background: #FFFFFF;
+border: 6px solid #000000;
+box-shadow: 21px 21px 0px rgba(0, 0, 0, 0.4);
+border-radius: 2px;
+
+
+/* Let’s start designing your project */
+
+position: absolute;
+width: 782px;
+height: 61px;
+left: 227px;
+top: 69px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 48px;
+line-height: 61px;
+
+color: #000000;
+
+
+
+/* Want to see how to transform your brand into a unique style. sent us a message */
+
+position: absolute;
+width: 831px;
+height: 82px;
+left: 228px;
+top: 151px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 400;
+font-size: 32px;
+line-height: 41px;
+text-align: center;
+
+color: #000000;
+
+
+
+/* Frame 14 */
+
+box-sizing: border-box;
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 30px 55px;
+gap: 10px;
+
+position: absolute;
+width: 352px;
+height: 97px;
+left: 466.92px;
+top: 284px;
+
+background: #BAE6FF;
+border: 8px solid #000000;
+border-radius: 92px;
+transform: rotate(0.54deg);
+
+
+/* Send us message */
+
+width: 242px;
+height: 37px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 700;
+font-size: 29px;
+line-height: 37px;
+/* identical to box height */
+text-align: center;
+
+color: #000000;
+
+transform: rotate(0.54deg);
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 15 */
+
+position: absolute;
+width: 38.55px;
+height: 81.23px;
+left: 852.11px;
+top: 334px;
+
+transform: rotate(32.89deg);
+
+
+/* Vector */
+
+position: absolute;
+left: 93.93%;
+right: -15.28%;
+top: 15.32%;
+bottom: 54.03%;
+
+background: #000000;
+transform: matrix(0.06, 1, 1, -0.06, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 72.2%;
+right: -28.5%;
+top: 44.19%;
+bottom: 25.45%;
+
+background: #000000;
+transform: matrix(0.06, 1, 1, -0.06, 0, 0);
+
+
+/* Vector */
+
+position: absolute;
+left: 32.62%;
+right: -7.15%;
+top: 60.03%;
+bottom: 18.24%;
+
+background: #000000;
+transform: matrix(0.06, 1, 1, -0.06, 0, 0);
+
+
+/* Vector */
+
+box-sizing: border-box;
+
+position: absolute;
+left: 63.89%;
+right: 25.62%;
+top: 87.23%;
+bottom: 10.73%;
+
+background: #F3ABCB;
+border: 2px solid #000000;
+box-shadow: 0px 7.76457px 0px #BEBFB4;
+transform: matrix(1, 0, 0, -1, 0, 0);
+
+
+/* Frame 95479 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 288px;
+
+position: absolute;
+width: 1253px;
+height: 49px;
+left: 101px;
+top: 6105px;
+
+
+
+/* Frame 15 */
+
+width: 154px;
+height: 49px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Frame 1 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 0px;
+gap: 15px;
+
+position: absolute;
+width: 132.96px;
+height: 49px;
+left: 0px;
+top: 0px;
+
+
+
+/* Vector */
+
+width: 48.96px;
+height: 49px;
+
+background: #0C0C0C;
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* znis */
+
+width: 69px;
+height: 46px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 400;
+font-size: 36px;
+line-height: 46px;
+/* identical to box height */
+
+color: #0C0C0C;
+
+border: 0.5px solid #0C0C0C;
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Portfolio 2024 */
+
+width: 235px;
+height: 41px;
+
+font-family: 'Space Grotesk';
+font-style: normal;
+font-weight: 500;
+font-size: 32px;
+line-height: 41px;
+/* identical to box height */
+text-align: center;
+
+color: #000000;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Frame 95478 */
+
+/* Auto layout */
+display: flex;
+flex-direction: row;
+align-items: flex-start;
+padding: 0px;
+gap: 72px;
+
+width: 288px;
+height: 48px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* icon-park-outline:dribble */
+
+width: 48px;
+height: 48px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 0;
+flex-grow: 0;
+
+
+/* Group */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 3px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 20.55%;
+right: 8.33%;
+top: 49.61%;
+bottom: 20.53%;
+
+border: 3px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 34.38%;
+right: 31.12%;
+top: 11.36%;
+bottom: 12.84%;
+
+border: 3px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.65%;
+right: 20.56%;
+top: 20.51%;
+bottom: 13.32%;
+
+border: 3px solid #000000;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+border: 3px solid #000000;
+
+
+/* ri:instagram-line */
+
+width: 48px;
+height: 48px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 1;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 8.33%;
+right: 8.33%;
+top: 8.33%;
+bottom: 8.33%;
+
+background: #000000;
+
+
+/* akar-icons:x-fill */
+
+width: 48px;
+height: 48px;
+
+
+/* Inside auto layout */
+flex: none;
+order: 2;
+flex-grow: 0;
+
+
+/* Vector */
+
+position: absolute;
+left: 10.42%;
+right: 10.42%;
+top: 8.33%;
+bottom: 8.33%;
+
+background: #000000;
+border: 0.5px solid #000000;
