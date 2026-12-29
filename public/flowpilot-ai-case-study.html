@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FlowPilot AI: a governed request-to-workflow handoff portfolio project by Zhen Xu.">
+  <title>FlowPilot AI | Case Study</title>
+  <style>
+    :root{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:#173b2d;background:#f7f8f2;line-height:1.65}
+    *{box-sizing:border-box}body{margin:0}main{max-width:980px;margin:0 auto;padding:48px 24px 80px}
+    a{color:#176b4b}header{padding:42px;border-radius:20px;background:#123d2e;color:#f8f7ed}
+    header p{max-width:720px;color:#d9e8dc}h1{font-size:clamp(2.2rem,6vw,4rem);line-height:1.1;margin:.2em 0}
+    h2{margin-top:42px;color:#123d2e}section{margin-top:30px}.links{display:flex;gap:14px;flex-wrap:wrap;margin-top:22px}
+    .button{display:inline-block;padding:10px 16px;border:1px solid #b5caba;border-radius:9px;background:#fff;text-decoration:none;font-weight:650}
+    .button.primary{background:#dcebd9;color:#123d2e;border-color:#dcebd9}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+    article{background:#fff;border:1px solid #dce5d8;border-radius:12px;padding:18px}.tag{display:inline-block;background:#e8f1e4;border-radius:99px;padding:3px 10px;margin:3px;font-size:.9rem}
+    .flow{padding:18px;background:#eef3e9;border-left:4px solid #779b67;border-radius:8px;font-weight:600}
+    footer{margin-top:50px;border-top:1px solid #dce5d8;padding-top:20px;color:#526b5b}
+  </style>
+</head>
+<body><main>
+<header>
+  <p>Applied AI · Workflow automation · Portfolio project</p>
+  <h1>FlowPilot AI</h1>
+  <p>A governed request-to-workflow handoff platform. It turns unclear internal requests into structured cases, retrieves policy evidence, and puts review controls between AI recommendations and external execution.</p>
+  <div class="links">
+    <a class="button primary" href="https://flowpilot-ai-eta.vercel.app/">Open live demo</a>
+    <a class="button" href="https://github.com/rencarc/flowpilot-ai">View source repository</a>
+  </div>
+</header>
+<section><h2>The problem</h2><p>Internal requests often arrive as free text, while the correct next step depends on policy scope, missing details, and approval rules. Sending an unclear request straight to automation can create an unsupported decision or an untraceable handoff.</p></section>
+<section><h2>What I built</h2><p>FlowPilot structures requests as persistent cases, retrieves policy excerpts with citations, and routes requests through evidence, completeness, risk, and approval checks. AI analysis is manually triggered to control model cost. The app separates recommendations from authorization and connector execution.</p>
+<div class="flow">Request → structured case → policy retrieval → scope and evidence checks → clarification / human review / eligible path → approved workflow template → authorized connector run → audit record</div></section>
+<section><h2>Key engineering decisions</h2><div class="grid">
+<article><strong>Evidence before recommendation</strong><p>Policy retrieval attaches source identifiers and excerpts. Missing evidence does not become an invented approval or rejection rule.</p></article>
+<article><strong>Human control</strong><p>High-risk, incomplete, or unresolved-conflict cases require review. AI workflow proposals are drafts; an admin must approve a template before it can be used.</p></article>
+<article><strong>Permission boundaries</strong><p>Supabase Auth, roles, server-side checks, and PostgreSQL RLS protect access. Connector calls stay on the backend.</p></article>
+<article><strong>Operational traceability</strong><p>Review decisions, workflow matches, runs, connector attempts, and failures are recorded for audit and troubleshooting.</p></article>
+</div></section>
+<section><h2>Python hybrid retrieval experiment</h2><p>I added a separate FastAPI service that combines Supabase pgvector semantic retrieval and PostgreSQL full-text search with reciprocal-rank fusion. It authenticates reviewer/admin requests and checks workspace scope. This API is an independent local demo: it is not deployed and is not connected to the Next.js app.</p>
+<div class="grid"><article><strong>Initial run</strong><p>8/10 actions and 8/10 exact citation sets on the fixed simulated suite.</p></article><article><strong>After targeted fix</strong><p>10/10 actions, 10/10 exact citation sets, and 10/10 required-source retrieval checks; 0 execution errors.</p></article></div>
+<p>The suite contains ten clearly labeled simulated policy cases. These results demonstrate regression testing on those fixtures; they are not a production accuracy or performance claim.</p></section>
+<section><h2>Stack</h2><p><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">Supabase</span><span class="tag">PostgreSQL</span><span class="tag">pgvector</span><span class="tag">OpenAI API</span><span class="tag">RAG</span><span class="tag">REST APIs</span><span class="tag">Webhooks</span></p></section>
+<section><h2>Limits and next steps</h2><p>This is a portfolio project using simulated evaluation policies. The Python API is not deployed or integrated with the main app. External connectors are demo integrations, not customer production deployments. Next steps are to deploy the independent API with verified authentication and workspace checks, record a short walkthrough, and validate the flow with real operational users.</p></section>
+<footer>Built by Zhen Xu · <a href="https://flowpilot-ai-eta.vercel.app/">Demo</a> · <a href="https://github.com/rencarc/flowpilot-ai">GitHub</a></footer>
+</main></body></html>
